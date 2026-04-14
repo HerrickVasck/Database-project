@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Library Management System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Library Management System</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="search.html">Search Books</a>
+      <a href="admin.html">Loans and Admin</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Welcome</h2>
+      <p>This is a working library system demo with HTML, CSS, C++, and MySQL.</p>
+      <div id="loginStatus"></div>
+    </section>
+
+    <section class="card">
+      <h2>Login</h2>
+      <label for="username">Username</label>
+      <input type="text" id="username" placeholder="Enter username">
+
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Enter password">
+
+      <button type="button" onclick="loginUser()">Login</button>
+
+      <p><strong>Demo accounts:</strong></p>
+      <p>Member: herrick / pass123</p>
+      <p>Librarian: tyrese / pass123</p>
+      <p>Admin: admin / admin123</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Library Management Database System</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

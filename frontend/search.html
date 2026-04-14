@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search Books</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Search Books</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="search.html">Search Books</a>
+      <a href="admin.html">Loans and Admin</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Search</h2>
+      <div id="loginStatus"></div>
+
+      <label for="searchType">Search By</label>
+      <select id="searchType">
+        <option value="title">Title</option>
+        <option value="author">Author</option>
+        <option value="genre">Genre</option>
+        <option value="isbn">ISBN</option>
+      </select>
+
+      <label for="searchInput">Enter Search Value</label>
+      <input type="text" id="searchInput" placeholder="Type here">
+
+      <button type="button" onclick="searchBooks()">Search</button>
+
+      <div id="results" class="spacer-top"></div>
+    </section>
+
+    <section class="card">
+      <h2>Available Copies</h2>
+      <button type="button" onclick="loadAvailableBooks()">Refresh Available Books</button>
+      <div id="availableResults" class="spacer-top"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Library Management Database System</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
